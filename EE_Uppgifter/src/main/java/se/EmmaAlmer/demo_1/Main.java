@@ -3,6 +3,8 @@ package se.EmmaAlmer.demo_1;
 import javax.validation.constraints.NotBlank;
 import java.util.List;
 
+import static se.EmmaAlmer.demo_1.Test.hej;
+
 public class Main {
 
     @NotBlank
@@ -15,11 +17,25 @@ public class Main {
             case 1 -> "Monday";
             case 2 -> "Tuesday";
             case 3 -> "Wednesday";
-            //Vad händer här?
+
             default -> "Unknown";
         };
         System.out.println(result);
 
-        //problem pga gammal version
+        Test test = new Test();
+        // getters och setters verkar inte finnas
+
+        int month = 2;
+        switch (month){
+            case 1:
+                System.out.println("januari");
+                break;
+            case 2:
+                System.out.println("februari");
+                break;
+            default:
+                System.out.println("nyår!");
+                break;
+        }
     }
 }
