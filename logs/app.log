@@ -1,0 +1,37 @@
+2025-11-25T14:17:11.463+01:00  INFO 22688 --- [lecture-three-exceptions] [main] c.e.l.three.exceptions.Application       : Starting Application using Java 21.0.9 with PID 22688 (C:\Users\emmm1\OneDrive\Documents\plugg\JavaEE\lecture-three-exceptions\build\classes\java\main started by emmm1 in C:\Users\emmm1\OneDrive\Documents\plugg\JavaEE\lecture-three-exceptions)
+2025-11-25T14:17:11.467+01:00  INFO 22688 --- [lecture-three-exceptions] [main] c.e.l.three.exceptions.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-11-25T14:17:12.169+01:00  INFO 22688 --- [lecture-three-exceptions] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-25T14:17:12.243+01:00  INFO 22688 --- [lecture-three-exceptions] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 1 JPA repository interface.
+2025-11-25T14:17:12.746+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-25T14:17:12.759+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-25T14:17:12.759+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-25T14:17:12.817+01:00  INFO 22688 --- [lecture-three-exceptions] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1305 ms
+2025-11-25T14:17:13.060+01:00  INFO 22688 --- [lecture-three-exceptions] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-25T14:17:13.221+01:00  INFO 22688 --- [lecture-three-exceptions] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:f03a9672-81ae-42f2-827a-982a5cdbca78 user=SA
+2025-11-25T14:17:13.223+01:00  INFO 22688 --- [lecture-three-exceptions] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-25T14:17:13.251+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-25T14:17:13.312+01:00  INFO 22688 --- [lecture-three-exceptions] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-11-25T14:17:13.829+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-25T14:17:13.901+01:00  INFO 22688 --- [lecture-three-exceptions] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:f03a9672-81ae-42f2-827a-982a5cdbca78]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.2.220
+	Default catalog/schema: F03A9672-81AE-42F2-827A-982A5CDBCA78/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-25T14:17:14.657+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-25T14:17:14.688+01:00  INFO 22688 --- [lecture-three-exceptions] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-25T14:17:14.762+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-25T14:17:14.934+01:00  WARN 22688 --- [lecture-three-exceptions] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-25T14:17:15.247+01:00  INFO 22688 --- [lecture-three-exceptions] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-25T14:17:15.255+01:00  INFO 22688 --- [lecture-three-exceptions] [main] c.e.l.three.exceptions.Application       : Started Application in 4.185 seconds (process running for 4.529)
+2025-11-25T14:17:25.362+01:00  INFO 22688 --- [lecture-three-exceptions] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-25T14:17:25.363+01:00  INFO 22688 --- [lecture-three-exceptions] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-25T14:17:25.364+01:00  INFO 22688 --- [lecture-three-exceptions] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-25T14:17:25.478+01:00  WARN 22688 --- [lecture-three-exceptions] [http-nio-8080-exec-1] c.e.l.three.exceptions.ValidationAdvice  : Validation failed: 1 errors → [price]
+2025-11-25T14:18:13.751+01:00  WARN 22688 --- [lecture-three-exceptions] [http-nio-8080-exec-4] c.e.l.three.exceptions.ValidationAdvice  : Validation failed: 1 errors → [name]
